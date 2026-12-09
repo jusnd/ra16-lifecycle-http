@@ -1,0 +1,22 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #5b6cb8, #8e6bbf);
+  min-height: 100vh;
+  color: #222;
+}
+
+#root {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.95);
+  min-height: 100vh;
+}
+
+.app h1 {
+  color: #333;
+}

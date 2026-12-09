@@ -1,0 +1,114 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.app-header h1 {
+  margin: 0;
+}
+
+/* Кнопка "Обновить" (зелёные стрелочки) */
+.refresh-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: #27ae60;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.refresh-btn:hover {
+  background: #1f8f50;
+  transform: rotate(180deg);
+}
+
+/* Форма добавления заметки */
+.notes-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.notes-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.notes-form button {
+  align-self: flex-end;
+  padding: 9px 24px;
+  border: none;
+  border-radius: 6px;
+  background: #4a90d9;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.notes-form button:hover {
+  background: #3a78c2;
+}
+
+/* Список заметок: карточки в ряд, переносятся на новую строку */
+.notes-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Карточка заметки */
+.note-card {
+  position: relative;
+  width: 160px;
+  min-height: 160px;
+  padding: 25px 15px 15px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  word-break: break-word;
+}
+
+.note-remove {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  border: none;
+  background: none;
+  color: #c0392b;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.note-content {
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+/* Состояния загрузки и ошибок */
+.status {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.status.error {
+  color: #c0392b;
+}
