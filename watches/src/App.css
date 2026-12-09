@@ -1,0 +1,143 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.app h1 {
+  text-align: center;
+}
+
+/* Форма добавления часов */
+.clock-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.clock-form .field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.clock-form label {
+  font-weight: 600;
+}
+
+.clock-form input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  min-width: 200px;
+}
+
+.clock-form button {
+  padding: 9px 20px;
+  border: none;
+  border-radius: 4px;
+  background: #4a90d9;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.clock-form button:hover {
+  background: #3a78c2;
+}
+
+/* Список часов */
+.clock-list {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Один экземпляр часов */
+.clock {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.clock-remove {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  border: none;
+  background: none;
+  color: #c0392b;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Циферблат */
+.clock-face {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  background: #fff;
+}
+
+/* Общий стиль стрелок: точка вращения — нижний центр стрелки */
+.hand {
+  position: absolute;
+  left: 50%;
+  transform-origin: bottom center;
+}
+
+.hour-hand {
+  width: 4px;
+  height: 30px;
+  background: #333;
+  bottom: 60px;
+  border-radius: 2px;
+}
+
+.minute-hand {
+  width: 2px;
+  height: 42px;
+  background: #666;
+  bottom: 60px;
+  border-radius: 2px;
+}
+
+.second-hand {
+  width: 1px;
+  height: 48px;
+  background: #c0392b;
+  bottom: 60px;
+}
+
+.center-dot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #333;
+}
+
+.clock-name {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.clock-digital {
+  font-variant-numeric: tabular-nums;
+  color: #555;
+}
